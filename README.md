@@ -1,3 +1,5 @@
+
+
 # 📡 IP Reputation Checker API
 
 The **IP Reputation Checker API** helps developers, security teams, and businesses assess the trustworthiness of IPv4/IPv6 addresses. Classifies IPs into categories (VPN, Proxy, Spam Source, Botnet, Clean).
@@ -10,7 +12,11 @@ The **IP Reputation Checker API** helps developers, security teams, and business
 * Email security
 * Web apps
 
+![IP Reputation Checker API](https://res.cloudinary.com/ds64xs2lp/image/upload/v1757694786/ip_address_e4in4i.gif)
 ---
+
+* [Get Started on RapidAPI](https://rapidapi.com/dakidarts-dakidarts-default/api/ip-reputation-checker-api)
+* [API Docs on Dakidarts](https://dakidarts.com/api/ip-reputation-checker-api/)
 
 ## 🔑 Authentication
 
@@ -82,6 +88,5 @@ POST /scan
 
 * `400` → Missing or invalid IP
 * `500` → API request failed or internal error
-
 
 
